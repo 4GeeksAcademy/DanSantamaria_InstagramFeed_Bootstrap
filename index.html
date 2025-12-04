@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container-fluid col-10">
+      <nav class="navbar bg-body-tertiary p-3 px-4">
+        <!-- Logo Instagram -->
+        <a class="navbar-brand d-flex align-items-center fs-5" href="#">
+          <i class="fa-brands fa-instagram"></i>
+          Instagram
+        </a>
+        <!-- Button trigger modal -->
+        <div class="d-flex gap-3">
+          <button
+            type="button"
+            class="btn btn-success d-flex"
+            data-bs-toggle="modal"
+            data-bs-target="#exampleModal"
+          >
+            Create a new post
+          </button>
+          <!-- Modal -->
+          <div
+            class="modal fade"
+            id="exampleModal"
+            tabindex="-1"
+            aria-labelledby="exampleModalLabel"
+            aria-hidden="true"
+          >
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h1 class="modal-title fs-5" id="exampleModalLabel">
+                    Create a new post
+                  </h1>
+                  <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"
+                  ></button>
+                </div>
+                <div class="modal-body">
+                  <p>Caption:</p>
+                  <textarea
+                    class="form-control"
+                    style="width: 100%; resize: both"
+                    rows="2"
+                    placeholder="Add the caption of the post here"
+                  ></textarea>
+                  <div class="mt-3">
+                    <button type="button" class="btn btn-outline-secondary">
+                      <i class="fa-solid fa-camera fs-6"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-secondary">
+                      <i class="fa-solid fa-location-dot fs-6"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal"
+                  >
+                    Close
+                  </button>
+                  <button type="button" class="btn btn-success">Publish</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Dropdown -->
+          <div class="dropdown d-flex">
+            <button
+              class="btn btn-secondary dropdown-toggle"
+              type="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <i class="fa-solid fa-gear"></i>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Profile</a></li>
+              <li><a class="dropdown-item" href="#">Accesibility</a></li>
+              <li><a class="dropdown-item" href="#">Privacy and data</a></li>
+              <hr />
+              <li><a class="dropdown-item text-danger" href="#">Log out</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <main class="m-3">
+        <!-- TABS -->
+        <ul
+          class="nav nav-tabs justify-content-center"
+          id="myTab"
+          role="tablist"
+        >
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link active"
+              id="home-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#home-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="home-tab-pane"
+              aria-selected="true"
+            >
+              <i class="fa-solid fa-grip"></i>
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="profile-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#profile-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="profile-tab-pane"
+              aria-selected="false"
+            >
+              <i class="fa-solid fa-square"></i>
+            </button>
+          </li>
+        </ul>
+        <div class="tab-content" id="myTabContent">
+          <!-- GRID CONTENT -->
+          <div
+            class="tab-pane fade show active"
+            id="home-tab-pane"
+            role="tabpanel"
+            aria-labelledby="home-tab"
+            tabindex="0"
+          >
+            <div class="row gap-2 mt-2">
+              <div class="col ratio ratio-1x1 overflow-hidden">
+                <img
+                  class="w-100 h-100 object-fit-cover"
+                  src="https://images.unsplash.com/photo-1516466723877-e4ec1d736c8a?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHdpbnRlcnxlbnwwfHwwfHx8MA%3D%3D"
+                  alt="..."
+                />
+              </div>
+              <div class="col ratio ratio-1x1 overflow-hidden">
+                <img
+                  class="w-100 h-100 object-fit-cover"
+                  src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2ludGVyfGVufDB8fDB8fHww"
+                  alt="..."
+                />
+              </div>
+              <div class="col ratio ratio-1x1 overflow-hidden">
+                <img
+                  class="w-100 h-100 object-fit-cover"
+                  src="https://images.unsplash.com/photo-1420585269105-d908ec316eb3?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8d2ludGVyfGVufDB8fDB8fHww"
+                  alt="..."
+                />
+              </div>
+            </div>
+            <div class="row gap-2 mt-2">
+              <div class="col ratio ratio-1x1 overflow-hidden">
+                <img
+                  class="w-100 h-100 object-fit-cover"
+                  src="https://images.unsplash.com/photo-1514377006585-6e7975371bd6?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8d2ludGVyJTIwY2hyaXN0bWFzfGVufDB8fDB8fHww"
+                  alt="..."
+                />
+              </div>
+              <div class="col ratio ratio-1x1 overflow-hidden">
+                <img
+                  class="w-100 h-100 object-fit-cover"
+                  src="https://images.unsplash.com/photo-1482331336918-c80fab6c90f2?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHdpbnRlcnxlbnwwfHwwfHx8MA%3D%3D"
+                  alt="..."
+                />
+              </div>
+              <div class="col ratio ratio-1x1 overflow-hidden">
+                <img
+                  class="w-100 h-100 object-fit-cover"
+                  src="https://images.unsplash.com/photo-1457269449834-928af64c684d?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2ludGVyfGVufDB8fDB8fHww"
+                  alt="..."
+                />
+              </div>
+            </div>
+            <div class="row gap-2 mt-2">
+              <div class="col ratio ratio-1x1 overflow-hidden">
+                <img
+                  class="w-100 h-100 object-fit-cover"
+                  src="https://images.unsplash.com/photo-1455156218388-5e61b526818b?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHdpbnRlcnxlbnwwfHwwfHx8MA%3D%3D"
+                  alt="..."
+                />
+              </div>
+              <div class="col ratio ratio-1x1 overflow-hidden">
+                <img
+                  class="w-100 h-100 object-fit-cover"
+                  src="https://plus.unsplash.com/premium_photo-1683147677709-ced8d967b0d3?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8d2ludGVyJTIwY2hyaXN0bWFzfGVufDB8fDB8fHww"
+                  alt="..."
+                />
+              </div>
+              <div class="col ratio ratio-1x1 overflow-hidden">
+                <img
+                  class="w-100 h-100 object-fit-cover"
+                  src="https://images.unsplash.com/photo-1485433592409-9018e83a1f0d?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHdpbnRlcnxlbnwwfHwwfHx8MA%3D%3D"
+                  alt="..."
+                />
+              </div>
+            </div>
+          </div>
+          <!-- POST CONTENT -->
+          <div
+            class="tab-pane fade"
+            id="profile-tab-pane"
+            role="tabpanel"
+            aria-labelledby="profile-tab"
+            tabindex="0"
+          >
+            <div class="card m-auto mt-3" style="width: 35rem">
+              <div class="d-flex justify-content-between p-2">
+                <h5>Winter Echo</h5>
+                <p class="small">Jan 4, 2024</p>
+              </div>
+              <img src="https://images.unsplash.com/photo-1516466723877-e4ec1d736c8a?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHdpbnRlcnxlbnwwfHwwfHx8MA%3D%3D" class="card-img-top rounded-0" />
+              <div class="card-body">
+                <p class="card-text">
+                  <h6>312 Likes</h6>
+                  Lorem ipsum dolor sit amet consectetur.
+                </p>
+              </div>
+            </div>
+
+            <div class="card m-auto mt-3" style="width: 35rem">
+              <div class="d-flex justify-content-between p-2">
+                <h5>Frozen Morning</h5>
+                <p class="small">Dec 12, 2023</p>
+              </div>
+              <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2ludGVyfGVufDB8fDB8fHww" class="card-img-top rounded-0" />
+              <div class="card-body">
+                <p class="card-text">
+                  <h6>128 Likes</h6>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi fuga porro.
+                </p>
+              </div>
+            </div>
+
+            <div class="card m-auto mt-3" style="width: 35rem">
+              <div class="d-flex justify-content-between p-2">
+                <h5>Snowfall Path</h5>
+                <p class="small">Feb 8, 2024</p>
+              </div>
+              <img src="https://images.unsplash.com/photo-1420585269105-d908ec316eb3?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8d2ludGVyfGVufDB8fDB8fHww" class="card-img-top rounded-0" />
+              <div class="card-body">
+                <p class="card-text">
+                  <h6>441 Likes</h6>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur soluta libero ratione.
+                </p>
+              </div>
+            </div>
+
+            <div class="card m-auto mt-3" style="width: 35rem">
+              <div class="d-flex justify-content-between p-2">
+                <h5>Chilly Forest Glow</h5>
+                <p class="small">Nov 21, 2023</p>
+              </div>
+              <img src="https://images.unsplash.com/photo-1514377006585-6e7975371bd6?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8d2ludGVyJTIwY2hyaXN0bWFzfGVufDB8fDB8fHww" class="card-img-top rounded-0" />
+              <div class="card-body">
+                <p class="card-text">
+                  <h6>209 Likes</h6>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores accusamus eum nam vitae.
+                </p>
+              </div>
+            </div>
+
+            <div class="card m-auto mt-3" style="width: 35rem">
+              <div class="d-flex justify-content-between p-2">
+                <h5>Winter Silence</h5>
+                <p class="small">Jan 14, 2025</p>
+              </div>
+              <img src="https://images.unsplash.com/photo-1482331336918-c80fab6c90f2?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHdpbnRlcnxlbnwwfHwwfHx8MA%3D%3D" class="card-img-top rounded-0" />
+              <div class="card-body">
+                <p class="card-text">
+                  <h6>587 Likes</h6>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                </p>
+              </div>
+            </div>
+
+            <div class="card m-auto mt-3" style="width: 35rem">
+              <div class="d-flex justify-content-between p-2">
+                <h5>Frosted Dreams</h5>
+                <p class="small">Dec 2, 2024</p>
+              </div>
+              <img src="https://images.unsplash.com/photo-1457269449834-928af64c684d?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2ludGVyfGVufDB8fDB8fHww" class="card-img-top rounded-0" />
+              <div class="card-body">
+                <p class="card-text">
+                  <h6>94 Likes</h6>
+                  Lorem ipsum dolor sit amet.
+                </p>
+              </div>
+            </div>
+
+            <div class="card m-auto mt-3" style="width: 35rem">
+              <div class="d-flex justify-content-between p-2">
+                <h5>Frozen Valley</h5>
+                <p class="small">Feb 22, 2024</p>
+              </div>
+              <img src="https://images.unsplash.com/photo-1455156218388-5e61b526818b?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHdpbnRlcnxlbnwwfHwwfHx8MA%3D%3D" class="card-img-top rounded-0" />
+              <div class="card-body">
+                <p class="card-text">
+                  <h6>371 Likes</h6>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim deleniti sit.
+                </p>
+              </div>
+            </div>
+
+            <div class="card m-auto mt-3" style="width: 35rem">
+              <div class="d-flex justify-content-between p-2">
+                <h5>White Night Chill</h5>
+                <p class="small">Jan 28, 2025</p>
+              </div>
+              <img src="https://plus.unsplash.com/premium_photo-1683147677709-ced8d967b0d3?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8d2ludGVyJTIwY2hyaXN0bWFzfGVufDB8fDB8fHww" class="card-img-top rounded-0" />
+              <div class="card-body">
+                <p class="card-text">
+                  <h6>159 Likes</h6>
+                  Lorem ipsum dolor sit amet, consectetur.
+                </p>
+              </div>
+            </div>
+
+            <div class="card m-auto mt-3" style="width: 35rem">
+              <div class="d-flex justify-content-between p-2">
+                <h5>Crystal Ridge</h5>
+                <p class="small">Dec 30, 2023</p>
+              </div>
+              <img src="https://images.unsplash.com/photo-1485433592409-9018e83a1f0d?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHdpbnRlcnxlbnwwfHwwfHx8MA%3D%3D" class="card-img-top rounded-0" />
+              <div class="card-body">
+                <p class="card-text">
+                  <h6>602 Likes</h6>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, quasi placeat debitis molestias sapiente dolore.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
